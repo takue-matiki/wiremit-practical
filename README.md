@@ -52,9 +52,9 @@ directly on your machine.
 
 ### 1. Clone the repository
 
-    git clone https://github.com/takue-matiki/wiremit-task.git
+    https://github.com/takue-matiki/wiremit-practical.git
 
-    cd wiremit-transfers
+    cd wiremit-practical
 
 ### 2. Configure environment variables
 
