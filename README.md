@@ -52,7 +52,7 @@ directly on your machine.
 
 ### 1. Clone the repository
 
-    https://github.com/takue-matiki/wiremit-practical.git
+    git clone https://github.com/takue-matiki/wiremit-practical.git
 
     cd wiremit-practical
 
